@@ -36,7 +36,7 @@
     "description": "IPTV player for Mac. Plays your own M3U playlist or video portal with a TV guide, catch-up, films and series, AirPlay and Picture in Picture. No account, no analytics.",
     "applicationCategory": "MultimediaApplication",
     "operatingSystem": "macOS 14 or later",
-    "softwareVersion": "0.1 beta",
+    "softwareVersion": "0.1.1 beta",
     "fileSize": "39 MB",
     "inLanguage": ["en", "ru", "az"],
     "url": "https://faiqrasulov.github.io/iptvglass/",
@@ -78,6 +78,7 @@
     <a class="brand" href="#top"><img src="assets/favicon-64.png" alt="" width="30" height="30"><span>IPTV Glass</span></a>
     <nav>
       <a href="#why" data-i18n="nav.why">Why Glass</a>
+      <a href="#films" data-i18n="nav.films">Films</a>
       <a href="#install" data-i18n="nav.install">Install</a>
       <a href="#apple-tv" data-i18n="nav.tv">Apple TV</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
@@ -178,6 +179,34 @@
       </div>
     </section>
 
+    <!-- Films and series from a video portal -->
+    <section id="films" class="films">
+      <div class="films-text">
+        <p class="kicker" data-i18n="films.kicker">Video portals</p>
+        <h2 data-i18n="films.h2">Films and series, too.</h2>
+        <p data-i18n="films.p">Many TV providers also give you a library of films and series, often called a video portal (VOD). Add its portal line next to your channels, and IPTV Glass turns it into a proper library.</p>
+        <ul class="ticks">
+          <li><svg class="i"><use href="#i-check"/></svg><span data-i18n="films.t1">Posters, years and descriptions, by category</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span data-i18n="films.t2">Seasons and episodes of every series</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span data-i18n="films.t3">Search, filters by genre and year, and carry on where you stopped</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span data-i18n="films.t4">On the Mac now; on Apple TV soon</span></li>
+        </ul>
+      </div>
+      <div class="pwin" aria-hidden="true">
+        <div class="pwin-bar"><i></i><i></i><i></i><span data-i18n="films.win">Films &amp; series</span><em data-i18n="films.search">Search films</em></div>
+        <div class="pgrid">
+          <figure style="--a:#2b5cff;--b:#00c2d8"><span class="tag">4K</span><b>Northern Line</b><small>2025</small></figure>
+          <figure style="--a:#ff6a3d;--b:#ffb347"><b>Salt &amp; Ember</b><small>2024</small><u style="--p:.42"></u></figure>
+          <figure style="--a:#7b3dff;--b:#ff5fa2"><span class="tag" data-i18n="films.s1">Series</span><b>Paper Moons</b><small data-i18n="films.ep">S2 · E4</small></figure>
+          <figure style="--a:#0f9d75;--b:#7be0a4"><b>The Quiet Harbour</b><small>2023</small></figure>
+          <figure style="--a:#c2185b;--b:#ff8a65"><b>Red Meridian</b><small>2025</small></figure>
+          <figure style="--a:#283593;--b:#7986cb"><span class="tag">4K</span><b>Last Train South</b><small>2024</small></figure>
+          <figure style="--a:#00838f;--b:#4dd0e1"><b>Glass Garden</b><small>2022</small><u style="--p:.78"></u></figure>
+          <figure style="--a:#5d4037;--b:#d7a86e"><span class="tag" data-i18n="films.s1">Series</span><b>Small Hours</b><small data-i18n="films.seasons">3 seasons</small></figure>
+        </div>
+      </div>
+    </section>
+
     <!-- Everything else -->
     <section class="more">
       <h2 data-i18n="more.h2">And everything else you'd expect</h2>
@@ -264,8 +293,10 @@
       <details><summary data-i18n="faq.1q">Does IPTV Glass include any channels?</summary><p data-i18n="faq.1a">No. It plays the playlist or video portal you already have from your TV provider. It doesn't sell, include or link to any channels.</p></details>
       <details><summary data-i18n="faq.2q">Which Macs does it run on?</summary><p data-i18n="faq.2a">Macs with Apple Silicon (M1 and later) and Intel Macs, on macOS 14 Sonoma or later.</p></details>
       <details><summary data-i18n="faq.3q">Why does macOS warn me the first time?</summary><p data-i18n="faq.3a">Apple checks apps from the internet with a step called notarization. This beta isn't notarized yet; that comes with the first full release. Until then, allow it once as shown above.</p></details>
-      <details><summary data-i18n="faq.4q">What does it send over the internet?</summary><p data-i18n="faq.4a">Only what it needs to play: your playlist and streams from your provider and, if you use them, a public TV guide and channel logos. No account, no analytics.</p></details>
+      <details><summary data-i18n="faq.4q">What does it send over the internet?</summary><p data-i18n="faq.4a">Only what it needs to play: your playlist and streams from your provider and, if you use them, a public TV guide and channel logos, plus a daily check for a new version on GitHub. No account, no analytics.</p></details>
       <details><summary data-i18n="faq.5q">Which playlists work?</summary><p data-i18n="faq.5a">M3U and M3U8 links (including Xtream get.php links), playlist files, and video portal lines (portal::…).</p></details>
+      <details><summary data-i18n="faq.7q">What is a video portal?</summary><p data-i18n="faq.7a">Some providers give you, next to the channels, a library of films and series. It comes as a portal line that starts with portal::. Paste it like a playlist link, and IPTV Glass shows the library with posters, seasons and episodes.</p></details>
+      <details><summary data-i18n="faq.8q">How do I get new versions?</summary><p data-i18n="faq.8a">From version 0.1.1, IPTV Glass checks once a day and updates itself with one click (Settings can turn the check off). Version 0.1.0: download it again from this page once.</p></details>
       <details><summary data-i18n="faq.6q">Is it free?</summary><p data-i18n="faq.6a">The beta is free.</p></details>
     </section>
 
