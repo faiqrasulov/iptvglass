@@ -4,145 +4,211 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IPTV Glass — a fast, private IPTV player for Mac</title>
-  <meta name="description" content="IPTV Glass plays your own IPTV playlist (M3U) and video portal on the Mac: TV guide, catch-up, films and series, AirPlay and Picture in Picture. Apple Silicon and Intel. No account, no tracking.">
+  <meta name="description" content="IPTV Glass plays your own IPTV playlist (M3U) and video portal on the Mac: TV guide, catch-up, films and series, AirPlay. Apple Silicon and Intel. No account, no tracking.">
   <meta property="og:title" content="IPTV Glass — IPTV player for Mac">
-  <meta property="og:description" content="Your own playlist, beautifully. TV guide, catch-up, films and series, AirPlay. Apple Silicon and Intel.">
-  <meta property="og:image" content="assets/icon-512.png">
+  <meta property="og:description" content="Your own playlist, made into real TV. Guide, catch-up, films and series, AirPlay. Apple Silicon and Intel.">
+  <meta property="og:image" content="https://faiqrasulov.github.io/iptvglass/assets/icon-512.png">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Icons: one line set, drawn once -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+      <symbol id="i-guide" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v16M13 13h5M13 16h3"/></symbol>
+      <symbol id="i-rewind" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></symbol>
+      <symbol id="i-engine" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+      <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/></symbol>
+      <symbol id="i-airplay" viewBox="0 0 24 24"><path d="M5 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-1"/><path d="m12 15 5 6H7z"/></symbol>
+      <symbol id="i-pip" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><rect x="12" y="11" width="7" height="6" rx="1.5"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+      <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    </defs>
+  </svg>
+
   <header class="nav">
-    <a class="brand" href="#top"><img src="assets/favicon-64.png" alt="" width="32" height="32"><span>IPTV Glass</span></a>
+    <a class="brand" href="#top"><img src="assets/favicon-64.png" alt="" width="30" height="30"><span>IPTV Glass</span></a>
     <nav>
-      <a href="#features">Features</a>
-      <a href="#install">Install</a>
-      <a href="#apple-tv">Apple TV</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-small" href="#download">Download</a>
+      <a href="#why" data-i18n="nav.why">Why Glass</a>
+      <a href="#install" data-i18n="nav.install">Install</a>
+      <a href="#apple-tv" data-i18n="nav.tv">Apple TV</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="az">AZ</button>
+      </div>
+      <a class="btn btn-small" href="#download" data-i18n="nav.download">Download</a>
     </nav>
   </header>
 
   <main id="top">
+    <!-- Hero: the product, not just the icon -->
     <section class="hero">
-      <img class="hero-icon" src="assets/icon-512.png" alt="IPTV Glass app icon" width="200" height="200">
-      <p class="eyebrow">For Mac · Apple TV coming soon</p>
-      <h1>Your channels,<br><span class="grad">beautifully simple.</span></h1>
-      <p class="lead">A fast, private IPTV player. Add your own playlist or video portal, and IPTV Glass does the rest: TV guide, catch-up, films and series, AirPlay.</p>
-      <div class="cta" id="download">
-        <a class="btn btn-big" href="https://github.com/faiqrasulov/iptvglass/releases/latest/download/IPTV-Glass.dmg">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          Download for Mac
-        </a>
-        <p class="meta">Version 0.1.0 (beta) · 39 MB · macOS 14 Sonoma or later · Apple Silicon and Intel</p>
-        <a class="link" href="#install">How to install →</a>
+      <div class="hero-text">
+        <p class="eyebrow"><img src="assets/favicon-64.png" alt="" width="22" height="22"><span data-i18n="hero.eyebrow">IPTV player for Mac · Apple TV soon</span></p>
+        <h1><span data-i18n="hero.h1a">Your playlist,</span><br><span class="grad" data-i18n="hero.h1b">made into real TV.</span></h1>
+        <p class="lead" data-i18n="hero.lead">Add the M3U link or video portal you already have. IPTV Glass turns it into channels with a guide, catch-up, films and series, and plays the streams other players give up on.</p>
+        <div class="cta" id="download">
+          <a class="btn btn-big" href="https://github.com/faiqrasulov/iptvglass/releases/latest/download/IPTV-Glass.dmg">
+            <svg class="i"><use href="#i-download"/></svg><span data-i18n="hero.download">Download for Mac</span>
+          </a>
+          <p class="meta" data-i18n="hero.meta">Free beta 0.1 · 39 MB · macOS 14 or later · Apple Silicon and Intel</p>
+          <p class="assure"><svg class="i"><use href="#i-check"/></svg><span data-i18n="hero.assure">macOS asks once before the first start, because the beta isn't notarized yet.</span> <a href="#install" data-i18n="hero.how">See how →</a></p>
+        </div>
+      </div>
+
+      <!-- A drawn Mac window (made-up channels; no real logos) -->
+      <div class="mac" aria-hidden="true">
+        <div class="mac-bar"><i></i><i></i><i></i><span>IPTV Glass</span></div>
+        <div class="mac-body">
+          <aside class="m-groups">
+            <b class="m-h" data-i18n="mock.groups">Groups</b>
+            <span class="on" data-i18n="mock.all">All channels</span>
+            <span data-i18n="mock.fav">Favourites</span>
+            <span data-i18n="mock.news">News</span>
+            <span data-i18n="mock.sport">Sport</span>
+            <span data-i18n="mock.films">Films</span>
+            <span data-i18n="mock.kids">Kids</span>
+          </aside>
+          <div class="m-list">
+            <div class="row"><em style="--c:#5b8cff">AO</em><div><b>Aurora One</b><small data-i18n="mock.p1">Morning Show</small><u style="--p:.62"></u></div></div>
+            <div class="row on"><em style="--c:#ff8a3d">AS</em><div><b>Atlas Sport</b><small data-i18n="mock.p2">Derby · live</small><u style="--p:.35"></u></div></div>
+            <div class="row"><em style="--c:#2ec4a6">HN</em><div><b>Harbor News</b><small data-i18n="mock.p3">News at One</small><u style="--p:.8"></u></div></div>
+            <div class="row"><em style="--c:#b66dff">K24</em><div><b>Kino 24</b><small data-i18n="mock.p4">Late Film</small><u style="--p:.18"></u></div></div>
+            <div class="row"><em style="--c:#ffcc3d">LK</em><div><b>Lumen Kids</b><small data-i18n="mock.p5">Cartoons</small><u style="--p:.5"></u></div></div>
+          </div>
+          <div class="m-video">
+            <div class="scene"><div class="sun"></div><div class="hill h1"></div><div class="hill h2"></div><span class="live">LIVE</span></div>
+            <div class="m-info"><b>Atlas Sport</b><span data-i18n="mock.p2">Derby · live</span></div>
+            <div class="m-bar"><svg class="i"><use href="#i-play"/></svg><span class="track"><span></span></span><svg class="i"><use href="#i-airplay"/></svg><svg class="i"><use href="#i-pip"/></svg></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="features" class="features">
-      <h2>Everything a TV evening needs</h2>
-      <div class="grid">
-        <article class="card">
-          <div class="ic">📺</div>
-          <h3>TV guide and catch-up</h3>
-          <p>What's on now and next on every channel, a full guide grid, and “watch from the start” when your provider keeps an archive.</p>
-        </article>
-        <article class="card">
-          <div class="ic">⚡️</div>
-          <h3>Plays what others won't</h3>
-          <p>Apple's own player first, and a built-in VLC engine for HEVC and 4K streams. It picks the right one by itself.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🎬</div>
-          <h3>Films and series</h3>
-          <p>Browse your video portal with posters, seasons and episodes, and carry on where you stopped.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🛰️</div>
-          <h3>AirPlay and Picture in Picture</h3>
-          <p>Send a channel to your Apple TV, or keep it in a corner while you work.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🌍</div>
-          <h3>Three languages</h3>
-          <p>English, Русский and Azərbaycan dili, chosen in the app.</p>
-        </article>
-        <article class="card">
-          <div class="ic">🔒</div>
-          <h3>Private by design</h3>
-          <p>No account and no tracking. Your playlist links stay on your Mac.</p>
-        </article>
+    <!-- Problem → handled -->
+    <section id="why" class="why">
+      <p class="kicker" data-i18n="why.kicker">Built for real playlists</p>
+      <h2 data-i18n="why.h2">The usual IPTV headaches, handled.</h2>
+      <div class="grid3">
+        <article class="pcard"><span class="bad">ERR · FORMAT</span><h3 data-i18n="why.1h">“This stream won't open.”</h3><p data-i18n="why.1p">Two engines inside: Apple's player for smooth everyday channels and VLC for HEVC and 4K. Glass checks the stream and picks the one that shows a picture.</p></article>
+        <article class="pcard"><span class="bad">EPG · EMPTY</span><h3 data-i18n="why.2h">“The guide is empty again.”</h3><p data-i18n="why.2p">Glass finds a free guide that fits your playlist and matches it by name. On our test playlist: 1,650 of 1,665 channels.</p></article>
+        <article class="pcard"><span class="bad">ENDED · 21:47</span><h3 data-i18n="why.3h">“I missed the start.”</h3><p data-i18n="why.3p">Watch from the start, or go back through the guide, on channels your provider keeps an archive for.</p></article>
+        <article class="pcard"><span class="bad">1,665 CH</span><h3 data-i18n="why.4h">“Too many channels.”</h3><p data-i18n="why.4p">Groups, favourites, recently watched and ⌘K to jump to any channel by name. Looking at a schedule never switches the channel.</p></article>
+        <article class="pcard"><span class="bad">LOST · 00:12</span><h3 data-i18n="why.5h">“It dropped again.”</h3><p data-i18n="why.5p">Live channels reconnect by themselves, and back from AirPlay the picture carries on without you switching channels.</p></article>
+        <article class="pcard"><span class="bad">TRACKING · ON</span><h3 data-i18n="why.6h">“Who sees my links?”</h3><p data-i18n="why.6p">Nobody. No account, no analytics, no server of ours. Your playlist and portal stay on your Mac.</p></article>
       </div>
     </section>
 
+    <!-- Everything else -->
+    <section class="more">
+      <h2 data-i18n="more.h2">And everything else you'd expect</h2>
+      <ul class="features">
+        <li><svg class="i"><use href="#i-film"/></svg><span data-i18n="more.1">Films and series from your portal, with resume</span></li>
+        <li><svg class="i"><use href="#i-guide"/></svg><span data-i18n="more.2">Full TV guide grid with what's on now</span></li>
+        <li><svg class="i"><use href="#i-rewind"/></svg><span data-i18n="more.3">Rewind live TV</span></li>
+        <li><svg class="i"><use href="#i-airplay"/></svg><span data-i18n="more.4">AirPlay to your Apple TV</span></li>
+        <li><svg class="i"><use href="#i-pip"/></svg><span data-i18n="more.5">Picture in Picture</span></li>
+        <li><svg class="i"><use href="#i-full"/></svg><span data-i18n="more.6">Full screen with a channel list at the edge</span></li>
+        <li><svg class="i"><use href="#i-globe"/></svg><span data-i18n="more.7">English, Русский, Azərbaycan dili</span></li>
+        <li><svg class="i"><use href="#i-moon"/></svg><span data-i18n="more.8">Light and dark</span></li>
+        <li><svg class="i"><use href="#i-chip"/></svg><span data-i18n="more.9">Apple Silicon and Intel</span></li>
+      </ul>
+    </section>
+
+    <!-- Install -->
     <section id="install" class="install">
-      <h2>Install in three steps</h2>
-      <p class="sub">IPTV Glass is a beta and isn't notarized by Apple yet, so macOS asks you once to confirm that you want to open it.</p>
+      <p class="kicker" data-i18n="inst.kicker">Install</p>
+      <h2 data-i18n="inst.h2">Three steps, one minute</h2>
+      <p class="sub" data-i18n="inst.sub">The beta isn't notarized by Apple yet, so macOS asks you once to confirm. After that it opens like any other app.</p>
       <ol class="steps">
         <li>
-          <div class="num">1</div>
+          <span class="num">1</span>
           <div>
-            <h3>Drag it to Applications</h3>
-            <p>Open <b>IPTV-Glass.dmg</b> from your Downloads and drag <b>IPTV Glass</b> onto the <b>Applications</b> folder.</p>
-            <div class="mock mock-dmg" aria-hidden="true">
-              <span class="tile"><img src="assets/favicon-64.png" alt="">IPTV Glass</span>
-              <span class="arrow">→</span>
-              <span class="tile folder">📁 Applications</span>
-            </div>
+            <h3 data-i18n="inst.1h">Drag it to Applications</h3>
+            <p data-i18n="inst.1p">Open IPTV-Glass.dmg from Downloads and drag IPTV Glass onto the Applications folder.</p>
+            <div class="mock mock-dmg" aria-hidden="true"><span class="tile"><img src="assets/favicon-64.png" alt="">IPTV Glass</span><span class="arrow">→</span><span class="tile"><span class="folder"></span>Applications</span></div>
           </div>
         </li>
         <li>
-          <div class="num">2</div>
+          <span class="num">2</span>
           <div>
-            <h3>Open it</h3>
-            <p>Open IPTV Glass from Applications. The first time, macOS says it can't check the app. Click <b>Done</b> (or <b>OK</b>).</p>
+            <h3 data-i18n="inst.2h">Open it once</h3>
+            <p data-i18n="inst.2p">macOS says it can't check the app. Click Done.</p>
           </div>
         </li>
         <li>
-          <div class="num">3</div>
+          <span class="num">3</span>
           <div>
-            <h3>Allow it once</h3>
-            <p><b>macOS 15 Sequoia and later:</b> open <b>System Settings → Privacy &amp; Security</b>, scroll down to “IPTV Glass was blocked…”, click <b>Open Anyway</b> and confirm with your password.</p>
-            <div class="mock mock-settings" aria-hidden="true">
-              <span>“IPTV Glass” was blocked to protect your Mac.</span>
-              <span class="fake-btn">Open Anyway</span>
-            </div>
-            <p><b>macOS 14 Sonoma:</b> Control-click (right-click) IPTV Glass in Applications, choose <b>Open</b>, then <b>Open</b> again.</p>
-            <p>After that it opens like any other app.</p>
+            <h3 data-i18n="inst.3h">Allow it</h3>
+            <p data-i18n-html="inst.3p"><b>macOS 15 and later:</b> System Settings → Privacy &amp; Security → scroll down → <b>Open Anyway</b>, then confirm.</p>
+            <div class="mock mock-settings" aria-hidden="true"><span data-i18n="inst.blocked">“IPTV Glass” was blocked to protect your Mac.</span><span class="fake-btn" data-i18n="inst.anyway">Open Anyway</span></div>
+            <p data-i18n-html="inst.3p14"><b>macOS 14:</b> Control-click IPTV Glass in Applications → Open → Open.</p>
           </div>
         </li>
       </ol>
       <details class="advanced">
-        <summary>Prefer the Terminal?</summary>
-        <p>After step 1, this does the same as step 3:</p>
+        <summary data-i18n="inst.term">Prefer the Terminal?</summary>
+        <p data-i18n="inst.termp">After step 1, this does the same as steps 2 and 3:</p>
         <pre><code>xattr -dr com.apple.quarantine "/Applications/IPTV Glass.app"</code></pre>
       </details>
-      <p class="sub">Then add your playlist: paste its link (M3U) or your video portal line in the window that opens.</p>
+      <p class="sub" data-i18n="inst.then">Then paste your playlist link (M3U) or portal line in the window that opens. Done.</p>
     </section>
 
+    <!-- Apple TV -->
     <section id="apple-tv" class="tv">
-      <div>
-        <p class="eyebrow">Coming soon</p>
-        <h2>IPTV Glass for Apple TV</h2>
-        <p>The same channels on the big screen, made for the Siri Remote: swipe for the channel list, swipe down for audio and subtitles, a channel strip in the info panel, and your films and series. Add your playlist by scanning a code with your phone; no typing with the remote.</p>
+      <div class="tv-text">
+        <p class="kicker" data-i18n="tv.kicker">Coming soon</p>
+        <h2 data-i18n="tv.h2">IPTV Glass for Apple TV</h2>
+        <p data-i18n="tv.p">Made for the Siri Remote: swipe for the channel list, down for audio and subtitles, up for the info panel with a channel strip. Add your playlist by scanning a code with your phone; no typing with the remote.</p>
+        <ul class="ticks">
+          <li><svg class="i"><use href="#i-check"/></svg><span data-i18n="tv.t1">Home menu with your playlists and recently watched</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span data-i18n="tv.t2">Films and series with posters and resume</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span data-i18n="tv.t3">Tells you when a 4K channel is too heavy and offers the HD one</span></li>
+        </ul>
+      </div>
+      <div class="tvset" aria-hidden="true">
+        <div class="tv-screen">
+          <div class="tv-top"><b>IPTV Glass</b><span>20:30</span></div>
+          <div class="tv-cards"><div class="tv-card main"><i></i><div><b data-i18n="mock.playlist">My playlist</b><small data-i18n="mock.count">1,665 channels</small></div></div><div class="tv-card films"><i></i><div><b data-i18n="mock.films2">Films &amp; series</b><small>12,000+</small></div></div><div class="tv-card add">+</div></div>
+          <small class="tv-h" data-i18n="mock.recent">Recently watched</small>
+          <div class="tv-tiles"><em style="--c:#ff8a3d">AS</em><em style="--c:#5b8cff">AO</em><em style="--c:#2ec4a6">HN</em><em style="--c:#b66dff">K24</em><em style="--c:#ffcc3d">LK</em></div>
+        </div>
+        <div class="tv-stand"></div>
       </div>
     </section>
 
+    <!-- FAQ -->
     <section id="faq" class="faq">
-      <h2>Questions</h2>
-      <details><summary>Does IPTV Glass include any channels?</summary><p>No. It plays the playlist or video portal you already have from your TV provider. It doesn't sell, include or link to any channels.</p></details>
-      <details><summary>Which Macs does it run on?</summary><p>Macs with Apple Silicon (M1 and later) and Intel Macs, on macOS 14 Sonoma or later.</p></details>
-      <details><summary>Why does macOS warn me when I first open it?</summary><p>Apple checks apps from the internet with a step called notarization. This beta isn't notarized yet; that comes with the first full release. Until then, allow it once as shown above.</p></details>
-      <details><summary>What does it send over the internet?</summary><p>Only what it needs to play: your playlist and streams from your provider, and, if you turn them on, a public TV guide and channel logos. No account, no analytics.</p></details>
-      <details><summary>Which playlist formats work?</summary><p>M3U and M3U8 links (including Xtream “get.php” links), playlist files, and portal lines (portal::…).</p></details>
+      <h2 data-i18n="faq.h2">Questions</h2>
+      <details><summary data-i18n="faq.1q">Does IPTV Glass include any channels?</summary><p data-i18n="faq.1a">No. It plays the playlist or video portal you already have from your TV provider. It doesn't sell, include or link to any channels.</p></details>
+      <details><summary data-i18n="faq.2q">Which Macs does it run on?</summary><p data-i18n="faq.2a">Macs with Apple Silicon (M1 and later) and Intel Macs, on macOS 14 Sonoma or later.</p></details>
+      <details><summary data-i18n="faq.3q">Why does macOS warn me the first time?</summary><p data-i18n="faq.3a">Apple checks apps from the internet with a step called notarization. This beta isn't notarized yet; that comes with the first full release. Until then, allow it once as shown above.</p></details>
+      <details><summary data-i18n="faq.4q">What does it send over the internet?</summary><p data-i18n="faq.4a">Only what it needs to play: your playlist and streams from your provider and, if you use them, a public TV guide and channel logos. No account, no analytics.</p></details>
+      <details><summary data-i18n="faq.5q">Which playlists work?</summary><p data-i18n="faq.5a">M3U and M3U8 links (including Xtream get.php links), playlist files, and video portal lines (portal::…).</p></details>
+      <details><summary data-i18n="faq.6q">Is it free?</summary><p data-i18n="faq.6a">The beta is free.</p></details>
+    </section>
+
+    <section class="final">
+      <h2 data-i18n="final.h2">Ready when your playlist is.</h2>
+      <a class="btn btn-big" href="https://github.com/faiqrasulov/iptvglass/releases/latest/download/IPTV-Glass.dmg"><svg class="i"><use href="#i-download"/></svg><span data-i18n="hero.download">Download for Mac</span></a>
+      <p class="meta" data-i18n="hero.meta">Free beta 0.1 · 39 MB · macOS 14 or later · Apple Silicon and Intel</p>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 IPTV Glass · Beta 0.1.0</p>
-    <p class="small">Plays some streams with <a href="https://code.videolan.org/videolan/VLCKit">VLCKit</a> by VideoLAN (LGPL 2.1); its licence is inside the app. Apple TV, AirPlay and Mac are trademarks of Apple Inc.</p>
+    <p>© 2026 IPTV Glass · <a href="https://github.com/faiqrasulov/iptvglass/releases" data-i18n="foot.releases">All versions</a></p>
+    <p class="small" data-i18n="foot.legal">Some streams play with VLCKit by VideoLAN (LGPL 2.1); its licence is inside the app. Apple TV, AirPlay and Mac are trademarks of Apple Inc. Channel names in the pictures are made up.</p>
   </footer>
+  <script src="i18n.js"></script>
 </body>
 </html>
