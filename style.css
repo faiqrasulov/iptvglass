@@ -386,3 +386,47 @@ footer p { margin: 4px 0; }
 .pgrid u { display: block; height: 3px; margin-top: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--accent) calc(var(--p) * 100%), rgba(255, 255, 255, 0.25) 0); }
 @media (max-width: 980px) { .films { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .films .kicker, .films h2 { text-align: center; } .pgrid { grid-template-columns: repeat(3, 1fr); } .pgrid figure:nth-child(n+7) { display: none; } }
+
+/* Mac + Apple TV: one scene in container units, played once (JS adds .play); without it the final state shows. */
+.pt { text-align: center; }
+.pt h2 { margin: 0 0 12px; }
+.pt-lead { max-width: 640px; margin: 0 auto 28px; color: var(--muted, #a3adcc); }
+.pt-small { max-width: 560px; margin: 22px auto 0; font-size: 14px; color: var(--muted, #a3adcc); }
+.pt-stage { container-type: inline-size; position: relative; width: 100%; max-width: 900px; aspect-ratio: 16 / 9; margin: 0 auto; overflow: hidden; border-radius: 22px; text-align: left;
+  background: radial-gradient(90% 90% at 30% 80%, #1b2348, #07090f 72%); border: 1px solid rgba(255,255,255,.08); }
+.pt-stage > * { position: absolute; }
+.pt-tv { left: 55cqw; top: 7cqw; width: 40cqw; height: 22.5cqw; background: #000; border: .7cqw solid #0b0b0d; border-radius: .8cqw; box-shadow: 0 2cqw 6cqw rgba(0,0,0,.6), 0 0 8cqw rgba(97,140,255,.18); overflow: hidden; box-sizing: content-box; }
+.pt-pitch { position: absolute; inset: 0; background: repeating-linear-gradient(90deg, #2e8b3a 0 8%, #2a7f35 8% 16%); }
+.pt-pitch::before { content: ""; position: absolute; left: 50%; top: 50%; width: 22%; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.8); border-radius: 50%; transform: translate(-50%,-50%); }
+.pt-pitch::after { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px solid rgba(255,255,255,.8); }
+.pt-pitch b { position: absolute; left: 4%; top: 6%; z-index: 1; padding: .8cqw 1.4cqw; border-radius: 1cqw; background: rgba(12,14,24,.82); color: #fff; font-size: 1.7cqw; line-height: 1.3; }
+.pt-pitch small { display: block; font-weight: 400; color: #a3adcc; font-size: 1.4cqw; }
+.pt-tvpitch b { font-size: 2.1cqw; }
+.pt-tvpitch small { font-size: 1.7cqw; }
+.pt-box { left: 71.5cqw; top: 34.5cqw; width: 8cqw; height: 2.4cqw; border-radius: .8cqw; background: linear-gradient(#2a2a2e, #0c0c0e); box-shadow: 0 .8cqw 2cqw rgba(0,0,0,.6), 0 0 3cqw rgba(97,168,255,.55); }
+.pt-lid { left: 4cqw; top: 15cqw; width: 42cqw; height: 26.5cqw; box-sizing: border-box; padding: 1.1cqw; border-radius: 1.4cqw 1.4cqw .4cqw .4cqw; background: #16181d; box-shadow: 0 3cqw 6cqw rgba(0,0,0,.6); }
+.pt-scr { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: .5cqw; background: #11162b; }
+.pt-base { left: 1.5cqw; top: 41.5cqw; width: 47cqw; height: 1.6cqw; border-radius: 0 0 1.6cqw 1.6cqw; background: linear-gradient(#c8ccd4, #8e939c); }
+.pt-btn { position: absolute; right: 2cqw; top: 2cqw; z-index: 2; display: inline-flex; align-items: center; gap: .8cqw; padding: .8cqw 1.4cqw; border-radius: 99px; background: rgba(12,14,24,.85); border: 1px solid rgba(255,255,255,.25); color: #fff; font-size: 1.8cqw; font-weight: 600; }
+.pt-btn .i { width: 2.2cqw; height: 2.2cqw; }
+.pt-over { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; background: rgba(8,10,20,.97); color: #fff; font-size: 2.2cqw; font-weight: 600; text-align: center; padding: 0 3cqw; }
+.pt-menu { left: 31cqw; top: 20.5cqw; z-index: 5; width: 22cqw; padding: 1.2cqw 1.4cqw; border-radius: 1.4cqw; background: rgba(40,44,60,.96); color: #fff; box-shadow: 0 1.6cqw 4cqw rgba(0,0,0,.5); opacity: 0; pointer-events: none; }
+.pt-menu small { display: block; margin-bottom: .8cqw; font-size: 1.5cqw; color: #a3adcc; }
+.pt-menu span { display: block; padding: .8cqw 1cqw; border-radius: .9cqw; background: #3d8bff; font-size: 1.9cqw; font-weight: 600; }
+.pt-float { left: 55cqw; top: 7cqw; width: 40cqw; height: 22.5cqw; z-index: 4; overflow: hidden; border-radius: .8cqw; box-shadow: 0 3cqw 6cqw rgba(0,0,0,.6); transform-origin: 0 0; opacity: 0; pointer-events: none; }
+.pt-cursor { left: 39cqw; top: 18cqw; z-index: 6; width: 0; height: 0; border-left: 1.1cqw solid transparent; border-right: 1.1cqw solid transparent; border-bottom: 2.2cqw solid #fff; transform: rotate(-30deg); filter: drop-shadow(0 1px 2px #000); opacity: 0; }
+.pt-stage.play .pt-cursor { animation: pt-cursor 9s ease-in-out both; }
+.pt-stage.play .pt-btn { animation: pt-btn 9s both; }
+.pt-stage.play .pt-menu { animation: pt-menu 9s both; }
+.pt-stage.play .pt-float { animation: pt-float 9s ease-in-out both; }
+.pt-stage.play .pt-tvpitch { animation: pt-tvon 9s both; }
+.pt-stage.play .pt-over { animation: pt-over 9s both; }
+.pt-stage.play .pt-box { animation: pt-glow 9s both; }
+@keyframes pt-cursor { 0% { opacity: 0; left: 24cqw; top: 33cqw; transform: rotate(-30deg) scale(1); } 12% { opacity: 1; } 28% { left: 40cqw; top: 18.5cqw; transform: rotate(-30deg) scale(1); } 31% { transform: rotate(-30deg) scale(.8); } 34%, 41% { left: 40cqw; top: 18.5cqw; transform: rotate(-30deg) scale(1); } 48% { left: 37cqw; top: 25.5cqw; transform: rotate(-30deg) scale(1); } 51% { transform: rotate(-30deg) scale(.8); } 54% { opacity: 1; transform: rotate(-30deg) scale(1); } 60%, 100% { opacity: 0; left: 37cqw; top: 25.5cqw; } }
+@keyframes pt-btn { 0%, 29% { background: rgba(12,14,24,.85); } 31%, 45% { background: #3d8bff; } 50%, 100% { background: rgba(12,14,24,.85); } }
+@keyframes pt-menu { 0%, 27% { opacity: 0; transform: translateY(-1cqw); } 31%, 53% { opacity: 1; transform: none; } 57%, 100% { opacity: 0; transform: none; } }
+@keyframes pt-float { 0%, 51% { opacity: 0; transform: translate(-48cqw, 10cqw) scale(.5); } 54% { opacity: 1; transform: translate(-48cqw, 10cqw) scale(.5); } 70% { opacity: 1; transform: none; } 78%, 100% { opacity: 0; transform: none; } }
+@keyframes pt-tvon { 0%, 66% { opacity: 0; } 76%, 100% { opacity: 1; } }
+@keyframes pt-over { 0%, 53% { opacity: 0; } 58%, 100% { opacity: 1; } }
+@keyframes pt-glow { 0%, 66% { box-shadow: 0 .8cqw 2cqw rgba(0,0,0,.6); } 72%, 84% { box-shadow: 0 0 4cqw rgba(97,168,255,.95), 0 .8cqw 2cqw rgba(0,0,0,.6); } 100% { box-shadow: 0 .8cqw 2cqw rgba(0,0,0,.6), 0 0 3cqw rgba(97,168,255,.55); } }
+@media (max-width: 600px) { .pt-pitch b { font-size: 2.6cqw; } .pt-pitch small { font-size: 2.1cqw; } .pt-tvpitch b { font-size: 3cqw; } .pt-tvpitch small { font-size: 2.4cqw; } .pt-btn { font-size: 2.7cqw; } .pt-btn .i { width: 3cqw; height: 3cqw; } .pt-menu small { font-size: 2.1cqw; } .pt-menu span, .pt-over { font-size: 2.6cqw; } }

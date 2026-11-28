@@ -73,4 +73,13 @@
       io.observe(el);
     });
   }
+
+  // --- Mac + Apple TV scene: plays once when it scrolls into view; reduced motion keeps the final state.
+  var pt = document.querySelector(".pt-stage");
+  if (pt && !calm && "IntersectionObserver" in window) {
+    var po = new IntersectionObserver(function (e) {
+      if (e[0].isIntersecting) { pt.classList.add("play"); po.disconnect(); }
+    }, { threshold: 0.6 });
+    po.observe(pt);
+  }
 })();
