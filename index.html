@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPTV Glass — a fast, private IPTV player for Mac</title>
+  <meta name="description" content="IPTV Glass plays your own IPTV playlist (M3U) and video portal on the Mac: TV guide, catch-up, films and series, AirPlay and Picture in Picture. Apple Silicon and Intel. No account, no tracking.">
+  <meta property="og:title" content="IPTV Glass — IPTV player for Mac">
+  <meta property="og:description" content="Your own playlist, beautifully. TV guide, catch-up, films and series, AirPlay. Apple Silicon and Intel.">
+  <meta property="og:image" content="assets/icon-512.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><img src="assets/favicon-64.png" alt="" width="32" height="32"><span>IPTV Glass</span></a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#apple-tv">Apple TV</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-small" href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-icon" src="assets/icon-512.png" alt="IPTV Glass app icon" width="200" height="200">
+      <p class="eyebrow">For Mac · Apple TV coming soon</p>
+      <h1>Your channels,<br><span class="grad">beautifully simple.</span></h1>
+      <p class="lead">A fast, private IPTV player. Add your own playlist or video portal, and IPTV Glass does the rest: TV guide, catch-up, films and series, AirPlay.</p>
+      <div class="cta" id="download">
+        <a class="btn btn-big" href="https://github.com/faiqrasulov/iptvglass/releases/latest/download/IPTV-Glass.dmg">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Mac
+        </a>
+        <p class="meta">Version 0.1.0 (beta) · 39 MB · macOS 14 Sonoma or later · Apple Silicon and Intel</p>
+        <a class="link" href="#install">How to install →</a>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Everything a TV evening needs</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="ic">📺</div>
+          <h3>TV guide and catch-up</h3>
+          <p>What's on now and next on every channel, a full guide grid, and “watch from the start” when your provider keeps an archive.</p>
+        </article>
+        <article class="card">
+          <div class="ic">⚡️</div>
+          <h3>Plays what others won't</h3>
+          <p>Apple's own player first, and a built-in VLC engine for HEVC and 4K streams. It picks the right one by itself.</p>
+        </article>
+        <article class="card">
+          <div class="ic">🎬</div>
+          <h3>Films and series</h3>
+          <p>Browse your video portal with posters, seasons and episodes, and carry on where you stopped.</p>
+        </article>
+        <article class="card">
+          <div class="ic">🛰️</div>
+          <h3>AirPlay and Picture in Picture</h3>
+          <p>Send a channel to your Apple TV, or keep it in a corner while you work.</p>
+        </article>
+        <article class="card">
+          <div class="ic">🌍</div>
+          <h3>Three languages</h3>
+          <p>English, Русский and Azərbaycan dili, chosen in the app.</p>
+        </article>
+        <article class="card">
+          <div class="ic">🔒</div>
+          <h3>Private by design</h3>
+          <p>No account and no tracking. Your playlist links stay on your Mac.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="install" class="install">
+      <h2>Install in three steps</h2>
+      <p class="sub">IPTV Glass is a beta and isn't notarized by Apple yet, so macOS asks you once to confirm that you want to open it.</p>
+      <ol class="steps">
+        <li>
+          <div class="num">1</div>
+          <div>
+            <h3>Drag it to Applications</h3>
+            <p>Open <b>IPTV-Glass.dmg</b> from your Downloads and drag <b>IPTV Glass</b> onto the <b>Applications</b> folder.</p>
+            <div class="mock mock-dmg" aria-hidden="true">
+              <span class="tile"><img src="assets/favicon-64.png" alt="">IPTV Glass</span>
+              <span class="arrow">→</span>
+              <span class="tile folder">📁 Applications</span>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="num">2</div>
+          <div>
+            <h3>Open it</h3>
+            <p>Open IPTV Glass from Applications. The first time, macOS says it can't check the app. Click <b>Done</b> (or <b>OK</b>).</p>
+          </div>
+        </li>
+        <li>
+          <div class="num">3</div>
+          <div>
+            <h3>Allow it once</h3>
+            <p><b>macOS 15 Sequoia and later:</b> open <b>System Settings → Privacy &amp; Security</b>, scroll down to “IPTV Glass was blocked…”, click <b>Open Anyway</b> and confirm with your password.</p>
+            <div class="mock mock-settings" aria-hidden="true">
+              <span>“IPTV Glass” was blocked to protect your Mac.</span>
+              <span class="fake-btn">Open Anyway</span>
+            </div>
+            <p><b>macOS 14 Sonoma:</b> Control-click (right-click) IPTV Glass in Applications, choose <b>Open</b>, then <b>Open</b> again.</p>
+            <p>After that it opens like any other app.</p>
+          </div>
+        </li>
+      </ol>
+      <details class="advanced">
+        <summary>Prefer the Terminal?</summary>
+        <p>After step 1, this does the same as step 3:</p>
+        <pre><code>xattr -dr com.apple.quarantine "/Applications/IPTV Glass.app"</code></pre>
+      </details>
+      <p class="sub">Then add your playlist: paste its link (M3U) or your video portal line in the window that opens.</p>
+    </section>
+
+    <section id="apple-tv" class="tv">
+      <div>
+        <p class="eyebrow">Coming soon</p>
+        <h2>IPTV Glass for Apple TV</h2>
+        <p>The same channels on the big screen, made for the Siri Remote: swipe for the channel list, swipe down for audio and subtitles, a channel strip in the info panel, and your films and series. Add your playlist by scanning a code with your phone; no typing with the remote.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>Questions</h2>
+      <details><summary>Does IPTV Glass include any channels?</summary><p>No. It plays the playlist or video portal you already have from your TV provider. It doesn't sell, include or link to any channels.</p></details>
+      <details><summary>Which Macs does it run on?</summary><p>Macs with Apple Silicon (M1 and later) and Intel Macs, on macOS 14 Sonoma or later.</p></details>
+      <details><summary>Why does macOS warn me when I first open it?</summary><p>Apple checks apps from the internet with a step called notarization. This beta isn't notarized yet; that comes with the first full release. Until then, allow it once as shown above.</p></details>
+      <details><summary>What does it send over the internet?</summary><p>Only what it needs to play: your playlist and streams from your provider, and, if you turn them on, a public TV guide and channel logos. No account, no analytics.</p></details>
+      <details><summary>Which playlist formats work?</summary><p>M3U and M3U8 links (including Xtream “get.php” links), playlist files, and portal lines (portal::…).</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 IPTV Glass · Beta 0.1.0</p>
+    <p class="small">Plays some streams with <a href="https://code.videolan.org/videolan/VLCKit">VLCKit</a> by VideoLAN (LGPL 2.1); its licence is inside the app. Apple TV, AirPlay and Mac are trademarks of Apple Inc.</p>
+  </footer>
+</body>
+</html>
