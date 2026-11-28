@@ -7,13 +7,47 @@
   <meta name="description" content="IPTV Glass plays your own IPTV playlist (M3U) and video portal on the Mac: TV guide, catch-up, films and series, AirPlay. Apple Silicon and Intel. No account, no tracking.">
   <meta property="og:title" content="IPTV Glass — IPTV player for Mac">
   <meta property="og:description" content="Your own playlist, made into real TV. Guide, catch-up, films and series, AirPlay. Apple Silicon and Intel.">
-  <meta property="og:image" content="https://faiqrasulov.github.io/iptvglass/assets/icon-512.png">
+  <meta property="og:image" content="https://faiqrasulov.github.io/iptvglass/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="IPTV Glass window on a Mac: channel list, live picture and what's on now and next">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://faiqrasulov.github.io/iptvglass/">
+  <meta property="og:site_name" content="IPTV Glass">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="az_AZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c1230">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://faiqrasulov.github.io/iptvglass/">
+  <link rel="alternate" hreflang="en" href="https://faiqrasulov.github.io/iptvglass/?lang=en">
+  <link rel="alternate" hreflang="ru" href="https://faiqrasulov.github.io/iptvglass/?lang=ru">
+  <link rel="alternate" hreflang="az" href="https://faiqrasulov.github.io/iptvglass/?lang=az">
+  <link rel="alternate" hreflang="x-default" href="https://faiqrasulov.github.io/iptvglass/">
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "IPTV Glass",
+    "description": "IPTV player for Mac. Plays your own M3U playlist or video portal with a TV guide, catch-up, films and series, AirPlay and Picture in Picture. No account, no analytics.",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "macOS 14 or later",
+    "softwareVersion": "0.1 beta",
+    "fileSize": "39 MB",
+    "inLanguage": ["en", "ru", "az"],
+    "url": "https://faiqrasulov.github.io/iptvglass/",
+    "image": "https://faiqrasulov.github.io/iptvglass/assets/icon-512.png",
+    "downloadUrl": "https://github.com/faiqrasulov/iptvglass/releases/latest/download/IPTV-Glass.dmg",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#top" data-i18n="nav.skip">Skip to content</a>
   <!-- Icons: one line set, drawn once -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
@@ -33,6 +67,10 @@
       <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
       <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
       <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></symbol>
+      <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
     </defs>
   </svg>
 
@@ -62,13 +100,18 @@
             <svg class="i"><use href="#i-download"/></svg><span data-i18n="hero.download">Download for Mac</span>
           </a>
           <p class="meta" data-i18n="hero.meta">Free beta 0.1 · 39 MB · macOS 14 or later · Apple Silicon and Intel</p>
+          <div class="elsewhere" hidden>
+            <p data-i18n="os.note">IPTV Glass is a Mac app, and this isn't a Mac. Send yourself the link and download it there.</p>
+            <button type="button" class="btn btn-ghost" id="send-link"><svg class="i"><use href="#i-send"/></svg><span data-i18n="os.send">Send the link to my Mac</span></button>
+            <span class="copied" role="status" data-i18n="os.copied" hidden>Link copied. Send it to yourself and open it on your Mac.</span>
+          </div>
           <p class="assure"><svg class="i"><use href="#i-check"/></svg><span data-i18n="hero.assure">macOS asks once before the first start, because the beta isn't notarized yet.</span> <a href="#install" data-i18n="hero.how">See how →</a></p>
         </div>
       </div>
 
-      <!-- A drawn Mac window (made-up channels; no real logos) -->
+      <!-- A drawn Mac window (made-up channels; no real logos). Click a channel: the picture and guide follow. -->
       <div class="mac" aria-hidden="true">
-        <div class="mac-bar"><i></i><i></i><i></i><span>IPTV Glass</span></div>
+        <div class="mac-bar"><i></i><i></i><i></i><span>IPTV Glass</span><span class="m-search"><svg class="i"><use href="#i-search"/></svg><span data-i18n="mock.search">Search channels</span><kbd>⌘K</kbd></span></div>
         <div class="mac-body">
           <aside class="m-groups">
             <b class="m-h" data-i18n="mock.groups">Groups</b>
@@ -80,32 +123,58 @@
             <span data-i18n="mock.kids">Kids</span>
           </aside>
           <div class="m-list">
-            <div class="row"><em style="--c:#5b8cff">AO</em><div><b>Aurora One</b><small data-i18n="mock.p1">Morning Show</small><u style="--p:.62"></u></div></div>
-            <div class="row on"><em style="--c:#ff8a3d">AS</em><div><b>Atlas Sport</b><small data-i18n="mock.p2">Derby · live</small><u style="--p:.35"></u></div></div>
-            <div class="row"><em style="--c:#2ec4a6">HN</em><div><b>Harbor News</b><small data-i18n="mock.p3">News at One</small><u style="--p:.8"></u></div></div>
-            <div class="row"><em style="--c:#b66dff">K24</em><div><b>Kino 24</b><small data-i18n="mock.p4">Late Film</small><u style="--p:.18"></u></div></div>
-            <div class="row"><em style="--c:#ffcc3d">LK</em><div><b>Lumen Kids</b><small data-i18n="mock.p5">Cartoons</small><u style="--p:.5"></u></div></div>
+            <div class="row" data-ch="0"><em style="--c:#5b8cff">AO</em><div><b>Aurora One</b><small data-i18n="mock.p1">Evening Show</small><u style="--p:.5"></u></div></div>
+            <div class="row on" data-ch="1"><em style="--c:#ff8a3d">AS</em><div><b>Atlas Sport</b><small data-i18n="mock.p2">Derby · live</small><u style="--p:.38"></u></div></div>
+            <div class="row" data-ch="2"><em style="--c:#2ec4a6">HN</em><div><b>Harbor News</b><small data-i18n="mock.p3">Evening News</small><u style="--p:.67"></u></div></div>
+            <div class="row" data-ch="3"><em style="--c:#b66dff">K24</em><div><b>Kino 24</b><small data-i18n="mock.p4">Feature Film</small><u style="--p:.55"></u></div></div>
+            <div class="row" data-ch="4"><em style="--c:#ffcc3d">LK</em><div><b>Lumen Kids</b><small data-i18n="mock.p5">Cartoons</small><u style="--p:.5"></u></div></div>
           </div>
           <div class="m-video">
-            <div class="scene"><div class="sun"></div><div class="hill h1"></div><div class="hill h2"></div><span class="live">LIVE</span></div>
-            <div class="m-info"><b>Atlas Sport</b><span data-i18n="mock.p2">Derby · live</span></div>
-            <div class="m-bar"><svg class="i"><use href="#i-play"/></svg><span class="track"><span></span></span><svg class="i"><use href="#i-airplay"/></svg><svg class="i"><use href="#i-pip"/></svg></div>
+            <div class="pane" data-ch="0">
+              <div class="scene s-show"><div class="sun"></div><div class="hill h1"></div><div class="hill h2"></div><div class="m-info"><b>Aurora One</b><span data-i18n="mock.p1">Evening Show</span></div></div>
+              <div class="m-guide"><div class="g now"><small>20:00 · <span data-i18n="mock.now">Now</span></small><b data-i18n="mock.p1">Evening Show</b><u style="--p:.5"></u></div><div class="g"><small>21:00 · <span data-i18n="mock.next">Next</span></small><b data-i18n="mock.n1">Travel Diary</b></div></div>
+            </div>
+            <div class="pane on" data-ch="1">
+              <div class="scene s-sport"><i class="pitch"></i><span class="bug">ATL 1 : 0 HRB · 47′</span><div class="m-info"><b>Atlas Sport</b><span data-i18n="mock.p2">Derby · live</span></div></div>
+              <div class="m-guide"><div class="g now"><small>19:45 · <span data-i18n="mock.now">Now</span></small><b data-i18n="mock.p2">Derby · live</b><u style="--p:.38"></u></div><div class="g"><small>21:45 · <span data-i18n="mock.next">Next</span></small><b data-i18n="mock.n2">Post-match Studio</b></div></div>
+            </div>
+            <div class="pane" data-ch="2">
+              <div class="scene s-news"><i class="globe"></i><i class="third"></i><div class="m-info"><b>Harbor News</b><span data-i18n="mock.p3">Evening News</span></div></div>
+              <div class="m-guide"><div class="g now"><small>20:00 · <span data-i18n="mock.now">Now</span></small><b data-i18n="mock.p3">Evening News</b><u style="--p:.67"></u></div><div class="g"><small>20:45 · <span data-i18n="mock.next">Next</span></small><b data-i18n="mock.n3">Weather</b></div></div>
+            </div>
+            <div class="pane" data-ch="3">
+              <div class="scene s-film"><i class="moon"></i><i class="city"></i><div class="m-info"><b>Kino 24</b><span data-i18n="mock.p4">Feature Film</span></div></div>
+              <div class="m-guide"><div class="g now"><small>19:30 · <span data-i18n="mock.now">Now</span></small><b data-i18n="mock.p4">Feature Film</b><u style="--p:.55"></u></div><div class="g"><small>21:20 · <span data-i18n="mock.next">Next</span></small><b data-i18n="mock.n4">Night Film</b></div></div>
+            </div>
+            <div class="pane" data-ch="4">
+              <div class="scene s-kids"><i class="b1"></i><i class="b2"></i><i class="b3"></i><div class="m-info"><b>Lumen Kids</b><span data-i18n="mock.p5">Cartoons</span></div></div>
+              <div class="m-guide"><div class="g now"><small>20:15 · <span data-i18n="mock.now">Now</span></small><b data-i18n="mock.p5">Cartoons</b><u style="--p:.5"></u></div><div class="g"><small>20:45 · <span data-i18n="mock.next">Next</span></small><b data-i18n="mock.n5">Bedtime Story</b></div></div>
+            </div>
+            <span class="live">LIVE</span>
+            <div class="m-bar"><svg class="i"><use href="#i-play"/></svg><svg class="i"><use href="#i-rewind"/></svg><span class="track"><span></span></span><svg class="i"><use href="#i-airplay"/></svg><svg class="i"><use href="#i-pip"/></svg><svg class="i"><use href="#i-full"/></svg></div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- What it is and isn't, in one line each -->
+    <ul class="trust">
+      <li><svg class="i"><use href="#i-list"/></svg><span data-i18n="trust.1">Bring your own playlist. No channels are included.</span></li>
+      <li><svg class="i"><use href="#i-lock"/></svg><span data-i18n="trust.2">No account, no analytics.</span></li>
+      <li><svg class="i"><use href="#i-gift"/></svg><span data-i18n="trust.3">The beta is free.</span></li>
+    </ul>
 
     <!-- Problem → handled -->
     <section id="why" class="why">
       <p class="kicker" data-i18n="why.kicker">Built for real playlists</p>
       <h2 data-i18n="why.h2">The usual IPTV headaches, handled.</h2>
       <div class="grid3">
-        <article class="pcard"><span class="bad">ERR · FORMAT</span><h3 data-i18n="why.1h">“This stream won't open.”</h3><p data-i18n="why.1p">Two engines inside: Apple's player for smooth everyday channels and VLC for HEVC and 4K. Glass checks the stream and picks the one that shows a picture.</p></article>
-        <article class="pcard"><span class="bad">EPG · EMPTY</span><h3 data-i18n="why.2h">“The guide is empty again.”</h3><p data-i18n="why.2p">Glass finds a free guide that fits your playlist and matches it by name. On our test playlist: 1,650 of 1,665 channels.</p></article>
-        <article class="pcard"><span class="bad">ENDED · 21:47</span><h3 data-i18n="why.3h">“I missed the start.”</h3><p data-i18n="why.3p">Watch from the start, or go back through the guide, on channels your provider keeps an archive for.</p></article>
-        <article class="pcard"><span class="bad">1,665 CH</span><h3 data-i18n="why.4h">“Too many channels.”</h3><p data-i18n="why.4p">Groups, favourites, recently watched and ⌘K to jump to any channel by name. Looking at a schedule never switches the channel.</p></article>
-        <article class="pcard"><span class="bad">LOST · 00:12</span><h3 data-i18n="why.5h">“It dropped again.”</h3><p data-i18n="why.5p">Live channels reconnect by themselves, and back from AirPlay the picture carries on without you switching channels.</p></article>
-        <article class="pcard"><span class="bad">TRACKING · ON</span><h3 data-i18n="why.6h">“Who sees my links?”</h3><p data-i18n="why.6p">Nobody. No account, no analytics, no server of ours. Your playlist and portal stay on your Mac.</p></article>
+        <article class="pcard"><p class="tagrow" aria-hidden="true"><span class="bad">ERR · FORMAT</span><span class="ok"><svg class="i"><use href="#i-check"/></svg></span></p><h3 data-i18n="why.1h">“This stream won't open.”</h3><p data-i18n="why.1p">Two engines inside: Apple's player for smooth everyday channels and VLC for HEVC and 4K. Glass checks the stream and picks the one that shows a picture.</p></article>
+        <article class="pcard"><p class="tagrow" aria-hidden="true"><span class="bad">EPG · EMPTY</span><span class="ok"><svg class="i"><use href="#i-check"/></svg></span></p><h3 data-i18n="why.2h">“The guide is empty again.”</h3><p data-i18n="why.2p">Glass finds a free guide that fits your playlist and matches it by name. On our test playlist: 1,650 of 1,665 channels.</p></article>
+        <article class="pcard"><p class="tagrow" aria-hidden="true"><span class="bad">ENDED · 21:47</span><span class="ok"><svg class="i"><use href="#i-check"/></svg></span></p><h3 data-i18n="why.3h">“I missed the start.”</h3><p data-i18n="why.3p">Watch from the start, or go back through the guide, on channels your provider keeps an archive for.</p></article>
+        <article class="pcard"><p class="tagrow" aria-hidden="true"><span class="bad">1,665 CH</span><span class="ok"><svg class="i"><use href="#i-check"/></svg></span></p><h3 data-i18n="why.4h">“Too many channels.”</h3><p data-i18n="why.4p">Groups, favourites, recently watched and ⌘K to jump to any channel by name. Looking at a schedule never switches the channel.</p></article>
+        <article class="pcard"><p class="tagrow" aria-hidden="true"><span class="bad">LOST · 00:12</span><span class="ok"><svg class="i"><use href="#i-check"/></svg></span></p><h3 data-i18n="why.5h">“It dropped again.”</h3><p data-i18n="why.5p">Live channels reconnect by themselves, and back from AirPlay the picture carries on without you switching channels.</p></article>
+        <article class="pcard"><p class="tagrow" aria-hidden="true"><span class="bad">TRACKING · ON</span><span class="ok"><svg class="i"><use href="#i-check"/></svg></span></p><h3 data-i18n="why.6h">“Who sees my links?”</h3><p data-i18n="why.6p">Nobody. No account, no analytics, no server of ours. Your playlist and portal stay on your Mac.</p></article>
       </div>
     </section>
 
@@ -130,13 +199,14 @@
       <p class="kicker" data-i18n="inst.kicker">Install</p>
       <h2 data-i18n="inst.h2">Three steps, one minute</h2>
       <p class="sub" data-i18n="inst.sub">The beta isn't notarized by Apple yet, so macOS asks you once to confirm. After that it opens like any other app.</p>
+      <p class="started" role="status" hidden><svg class="i"><use href="#i-check"/></svg><span data-i18n="inst.started">Your download has started. Now the three steps:</span></p>
       <ol class="steps">
         <li>
           <span class="num">1</span>
           <div>
             <h3 data-i18n="inst.1h">Drag it to Applications</h3>
             <p data-i18n="inst.1p">Open IPTV-Glass.dmg from Downloads and drag IPTV Glass onto the Applications folder.</p>
-            <div class="mock mock-dmg" aria-hidden="true"><span class="tile"><img src="assets/favicon-64.png" alt="">IPTV Glass</span><span class="arrow">→</span><span class="tile"><span class="folder"></span>Applications</span></div>
+            <div class="mock mock-dmg" aria-hidden="true"><span class="tile"><img src="assets/favicon-64.png" alt="">IPTV Glass</span><span class="arrow">→</span><span class="tile"><span class="folder"></span><span data-i18n="inst.apps">Applications</span></span></div>
           </div>
         </li>
         <li>
@@ -144,6 +214,7 @@
           <div>
             <h3 data-i18n="inst.2h">Open it once</h3>
             <p data-i18n="inst.2p">macOS says it can't check the app. Click Done.</p>
+            <div class="mock mock-alert" aria-hidden="true"><img src="assets/favicon-64.png" alt="" width="40" height="40"><b data-i18n="inst.dlg">“IPTV Glass” Not Opened</b><span class="alert-btns"><span class="fake-btn dimmed" data-i18n="inst.trash">Move to Trash</span><span class="fake-btn pick" data-i18n="inst.done">Done</span></span></div>
           </div>
         </li>
         <li>
@@ -151,7 +222,7 @@
           <div>
             <h3 data-i18n="inst.3h">Allow it</h3>
             <p data-i18n-html="inst.3p"><b>macOS 15 and later:</b> System Settings → Privacy &amp; Security → scroll down → <b>Open Anyway</b>, then confirm.</p>
-            <div class="mock mock-settings" aria-hidden="true"><span data-i18n="inst.blocked">“IPTV Glass” was blocked to protect your Mac.</span><span class="fake-btn" data-i18n="inst.anyway">Open Anyway</span></div>
+            <div class="mock mock-settings" aria-hidden="true"><span data-i18n="inst.blocked">“IPTV Glass” was blocked to protect your Mac.</span><span class="fake-btn pick" data-i18n="inst.anyway">Open Anyway</span></div>
             <p data-i18n-html="inst.3p14"><b>macOS 14:</b> Control-click IPTV Glass in Applications → Open → Open.</p>
           </div>
         </li>
@@ -179,7 +250,7 @@
       <div class="tvset" aria-hidden="true">
         <div class="tv-screen">
           <div class="tv-top"><b>IPTV Glass</b><span>20:30</span></div>
-          <div class="tv-cards"><div class="tv-card main"><i></i><div><b data-i18n="mock.playlist">My playlist</b><small data-i18n="mock.count">1,665 channels</small></div></div><div class="tv-card films"><i></i><div><b data-i18n="mock.films2">Films &amp; series</b><small>12,000+</small></div></div><div class="tv-card add">+</div></div>
+          <div class="tv-cards"><div class="tv-card main"><i></i><div><b data-i18n="mock.playlist">My playlist</b><small data-i18n="mock.count">1,665 channels</small></div></div><div class="tv-card films"><i></i><div><b data-i18n="mock.films2">Films &amp; series</b><small data-i18n="mock.fcount">12,000+</small></div></div><div class="tv-card add"><span class="qr"><i></i></span><small data-i18n="mock.qr">Add from phone</small></div></div>
           <small class="tv-h" data-i18n="mock.recent">Recently watched</small>
           <div class="tv-tiles"><em style="--c:#ff8a3d">AS</em><em style="--c:#5b8cff">AO</em><em style="--c:#2ec4a6">HN</em><em style="--c:#b66dff">K24</em><em style="--c:#ffcc3d">LK</em></div>
         </div>
@@ -210,5 +281,6 @@
     <p class="small" data-i18n="foot.legal">Some streams play with VLCKit by VideoLAN (LGPL 2.1); its licence is inside the app. Apple TV, AirPlay and Mac are trademarks of Apple Inc. Channel names in the pictures are made up.</p>
   </footer>
   <script src="i18n.js"></script>
+  <script src="site.js"></script>
 </body>
 </html>

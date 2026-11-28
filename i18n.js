@@ -5,7 +5,7 @@
   var T = {
     ru: {
       "meta.title": "IPTV Glass — быстрый приватный IPTV-плеер для Mac",
-      "nav.why": "Почему Glass", "nav.install": "Установка", "nav.tv": "Apple TV", "nav.faq": "Вопросы", "nav.download": "Скачать",
+      "nav.why": "Почему Glass", "nav.install": "Установка", "nav.tv": "Apple TV", "nav.faq": "Вопросы", "nav.download": "Скачать", "nav.skip": "Перейти к содержанию",
       "hero.eyebrow": "IPTV-плеер для Mac · скоро на Apple TV",
       "hero.h1a": "Ваш плейлист\u00a0—", "hero.h1b": "теперь настоящее\u00a0ТВ.",
       "hero.lead": "Добавьте M3U-ссылку или видеопортал, которые у вас уже есть. IPTV Glass превратит их в каналы с телепрограммой, архивом, фильмами и сериалами — и включит потоки, на которых другие плееры сдаются.",
@@ -13,8 +13,14 @@
       "hero.meta": "Бесплатная бета 0.1 · 39 МБ · macOS 14 и новее · Apple Silicon и Intel",
       "hero.assure": "При первом запуске macOS один раз спросит разрешение: бета пока не прошла нотаризацию Apple.",
       "hero.how": "Как это сделать →",
+      "os.note": "IPTV Glass — программа для Mac, а это не Mac. Отправьте себе ссылку и скачайте её там.",
+      "os.send": "Отправить себе ссылку",
+      "os.copied": "Ссылка скопирована. Отправьте её себе и откройте на Mac.",
+      "trust.1": "Плейлист — ваш. Каналов в программе нет.", "trust.2": "Без аккаунта и аналитики.", "trust.3": "Бета бесплатная.",
       "mock.groups": "Группы", "mock.all": "Все каналы", "mock.fav": "Избранное", "mock.news": "Новости", "mock.sport": "Спорт", "mock.films": "Кино", "mock.kids": "Детские",
-      "mock.p1": "Утреннее шоу", "mock.p2": "Дерби · прямой эфир", "mock.p3": "Новости в час", "mock.p4": "Ночной фильм", "mock.p5": "Мультфильмы",
+      "mock.p1": "Вечернее шоу", "mock.p2": "Дерби · прямой эфир", "mock.p3": "Вечерние новости", "mock.p4": "Художественный фильм", "mock.p5": "Мультфильмы",
+      "mock.n1": "Дневник путешествий", "mock.n2": "Студия после матча", "mock.n3": "Погода", "mock.n4": "Ночной фильм", "mock.n5": "Сказка на ночь",
+      "mock.now": "Сейчас", "mock.next": "Далее", "mock.search": "Поиск каналов", "mock.qr": "С телефона", "mock.fcount": "12 000+", "inst.apps": "Программы",
       "mock.playlist": "Мой плейлист", "mock.count": "1 665 каналов", "mock.films2": "Фильмы и сериалы", "mock.recent": "Недавно смотрели",
       "why.kicker": "Для настоящих плейлистов", "why.h2": "Привычные проблемы IPTV — решены.",
       "why.1h": "«Этот поток не открывается»", "why.1p": "Внутри два движка: плеер Apple для обычных каналов и VLC для HEVC и 4K. Glass проверяет поток и выбирает тот, что показывает картинку.",
@@ -31,6 +37,7 @@
       "inst.sub": "Бета пока не прошла нотаризацию Apple, поэтому macOS один раз попросит подтверждение. После этого программа открывается как любая другая.",
       "inst.1h": "Перетащите в «Программы»", "inst.1p": "Откройте IPTV-Glass.dmg из «Загрузок» и перетащите IPTV Glass на папку «Программы».",
       "inst.2h": "Откройте один раз", "inst.2p": "macOS сообщит, что не может проверить программу. Нажмите «Готово».",
+      "inst.started": "Загрузка началась. Теперь три шага:", "inst.dlg": "Приложение «IPTV Glass» не открыто", "inst.done": "Готово", "inst.trash": "Переместить в Корзину",
       "inst.3h": "Разрешите",
       "inst.3p": "<b>macOS 15 и новее:</b> Системные настройки → Конфиденциальность и безопасность → прокрутите вниз → <b>Все равно открыть</b> и подтвердите.",
       "inst.blocked": "Программа «IPTV Glass» заблокирована для защиты Mac.", "inst.anyway": "Все равно открыть",
@@ -54,7 +61,7 @@
     },
     az: {
       "meta.title": "IPTV Glass — Mac üçün sürətli və məxfi IPTV pleyer",
-      "nav.why": "Niyə Glass", "nav.install": "Quraşdırma", "nav.tv": "Apple TV", "nav.faq": "Suallar", "nav.download": "Yüklə",
+      "nav.why": "Niyə Glass", "nav.install": "Quraşdırma", "nav.tv": "Apple TV", "nav.faq": "Suallar", "nav.download": "Yüklə", "nav.skip": "Məzmuna keç",
       "hero.eyebrow": "Mac üçün IPTV pleyer · tezliklə Apple TV-də",
       "hero.h1a": "Pleylistiniz", "hero.h1b": "əsl televiziyaya çevrilir.",
       "hero.lead": "Artıq sizdə olan M3U linkini və ya video portalı əlavə edin. IPTV Glass onu teleproqramı, arxivi, filmləri və serialları olan kanallara çevirir, başqa pleyerlərin aça bilmədiyi yayımları da oynadır.",
@@ -62,8 +69,14 @@
       "hero.meta": "Pulsuz beta 0.1 · 39 MB · macOS 14 və yenisi · Apple Silicon və Intel",
       "hero.assure": "İlk açılışda macOS bir dəfə icazə soruşur, çünki beta hələ Apple-ın notarizasiyasından keçməyib.",
       "hero.how": "Necə edilir →",
+      "os.note": "IPTV Glass Mac proqramıdır, bu cihaz isə Mac deyil. Linki özünüzə göndərin və Mac-də yükləyin.",
+      "os.send": "Linki Mac-imə göndər",
+      "os.copied": "Link kopyalandı. Özünüzə göndərin və Mac-də açın.",
+      "trust.1": "Pleylist sizindir. Proqramda kanal yoxdur.", "trust.2": "Hesab yoxdur, analitika yoxdur.", "trust.3": "Beta pulsuzdur.",
       "mock.groups": "Qruplar", "mock.all": "Bütün kanallar", "mock.fav": "Seçilmişlər", "mock.news": "Xəbərlər", "mock.sport": "İdman", "mock.films": "Kino", "mock.kids": "Uşaq",
-      "mock.p1": "Səhər şousu", "mock.p2": "Derbi · canlı", "mock.p3": "Günorta xəbərləri", "mock.p4": "Gecə filmi", "mock.p5": "Cizgi filmləri",
+      "mock.p1": "Axşam şousu", "mock.p2": "Derbi · canlı", "mock.p3": "Axşam xəbərləri", "mock.p4": "Bədii film", "mock.p5": "Cizgi filmləri",
+      "mock.n1": "Səyahət gündəliyi", "mock.n2": "Matçdan sonra", "mock.n3": "Hava", "mock.n4": "Gecə filmi", "mock.n5": "Yuxu nağılı",
+      "mock.now": "İndi", "mock.next": "Sonra", "mock.search": "Kanal axtarışı", "mock.qr": "Telefondan", "mock.fcount": "12 000+", "inst.apps": "Applications",
       "mock.playlist": "Pleylistim", "mock.count": "1 665 kanal", "mock.films2": "Filmlər və seriallar", "mock.recent": "Son baxılanlar",
       "why.kicker": "Əsl pleylistlər üçün", "why.h2": "Tanış IPTV problemləri — həll olunub.",
       "why.1h": "«Bu yayım açılmır»", "why.1p": "İçəridə iki mühərrik var: adi kanallar üçün Apple pleyeri, HEVC və 4K üçün VLC. Glass yayımı yoxlayır və görüntü göstərəni seçir.",
@@ -80,6 +93,7 @@
       "inst.sub": "Beta hələ Apple-ın notarizasiyasından keçməyib, ona görə macOS bir dəfə təsdiq istəyir. Sonra adi proqram kimi açılır.",
       "inst.1h": "Applications qovluğuna sürükləyin", "inst.1p": "Downloads-dan IPTV-Glass.dmg faylını açın və IPTV Glass-ı Applications qovluğunun üstünə sürükləyin.",
       "inst.2h": "Bir dəfə açın", "inst.2p": "macOS proqramı yoxlaya bilmədiyini deyəcək. Done düyməsini basın.",
+      "inst.started": "Yükləmə başladı. İndi üç addım:", "inst.dlg": "“IPTV Glass” Not Opened", "inst.done": "Done", "inst.trash": "Move to Trash",
       "inst.3h": "İcazə verin",
       "inst.3p": "<b>macOS 15 və yenisi:</b> System Settings → Privacy &amp; Security → aşağı sürüşdürün → <b>Open Anyway</b>, sonra təsdiqləyin.",
       "inst.blocked": "“IPTV Glass” was blocked to protect your Mac.", "inst.anyway": "Open Anyway",
@@ -138,6 +152,10 @@
   document.querySelectorAll(".lang button").forEach(function (b) {
     b.addEventListener("click", function () {
       try { localStorage.setItem("lang", b.dataset.lang); } catch (e) {}
+      try {
+        var u = new URL(location.href); u.searchParams.set("lang", b.dataset.lang);
+        history.replaceState(null, "", u);
+      } catch (e) {}
       apply(b.dataset.lang);
     });
   });
